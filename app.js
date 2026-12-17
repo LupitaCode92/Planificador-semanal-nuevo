@@ -2,7 +2,7 @@
   const STORAGE_KEY = 'planificador_semanal_v1';
   const THEME_KEY = 'planificador_theme';
 
-  console.log("PRUEBAS DE GIT");
+  console.log("PRUEBAS DE GIT, CAMBIOS QUE VIENEN DESDE RAMA PRUEBAS");
 
   const DAYS = [
     { id: 'lun', label: 'Lun', full: 'Lunes' },
